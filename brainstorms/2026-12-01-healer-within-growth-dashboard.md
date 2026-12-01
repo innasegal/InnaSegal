@@ -44,6 +44,24 @@ A growth dashboard for students, built in code as its own website (probably on a
 - To be guided by Inna through a process, the student opens the app and presses play. It plays directly in the app.
 - **Automatic completion:** if they press play in the app and the audio reaches the end, that process is marked as done for the day automatically. No manual tick needed.
 
+## Research (round 3)
+
+Web research on engagement, AI plan-building, safety/legal and build options is in [2026-12-01-healer-within-research.md](2026-12-01-healer-within-research.md). It also lists feature ideas not yet discussed.
+
+Questions the research raised:
+
+- Does a catalogue exist of which process is for what, with cautions? (Asked twice, not yet answered. Everything else rests on it.)
+- Does Inna want AI choosing processes for trauma and health issues at all, and how much does she want to approve?
+- Privacy promise: the AI provider must receive the intake text. What wording is acceptable?
+- Real App Store / Play Store app (needed for reliable audio on iPhone) vs. website only to start.
+- Streak style: strict daily streak vs. weekly target with grace days.
+- What happens when a student is in distress: who is the human contact?
+- How practitioners are vetted, and whether the business takes a fee.
+- Is the dashboard included with the course or a paid extra? Does access expire?
+- Students doing the live workshop a second or third time: how does the plan fit around it?
+- 18+ only?
+- Has a lawyer looked at health claims and privacy for the existing business?
+
 ## Open questions
 
 - Who picks the "best version" of each process audio, and where those recordings live today.
