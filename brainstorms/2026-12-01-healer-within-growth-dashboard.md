@@ -1,0 +1,48 @@
+# Awaken the Healer Within — Growth Dashboard
+
+Brainstorm notes. Started 2026-12-01. Status: early idea, nothing decided on how it gets built.
+
+## Background (as described)
+
+- **Awaken the Healer Within, Level 1** — Inna Segal's 10-day workshop: 9 teaching days, 1 rest day in the middle to assimilate.
+- Live on Zoom. Students may attend 3 times for the one price.
+- Daily replays plus edited replays go into the members area, hosted in Go High Level.
+- There is also a **Level 2** and a **Practitioners course**.
+- Inna teaches knowledge and processes; students have to use the processes on themselves.
+
+## The idea
+
+A growth dashboard for students, built in code as its own website (probably on a new domain), usable large on desktop and quick on a phone ("website they log into, but also an app on their phone").
+
+**Why:** to encourage students to keep learning and growing, and to know what to do next.
+
+## What it does
+
+1. **Login and level** — students who own the courses log in. The dashboard shows their level (Level 1, Level 2, Practitioner) and what they have access to, and describes the different levels/courses.
+2. **Private intake** — the student records which areas of life they want to work on: trauma, emotional issues, health issues, often several of each. Everyone is different. This space is private to them; it does not go anywhere else. They also share their goals.
+3. **AI mapping** — AI maps their goals and areas to the tools/processes Inna teaches that fit best.
+4. **Tailor-made plan** — built between the student and the dashboard, after asking things like:
+   - How many hours a day?
+   - How many hours a week?
+   - How many days a week can you do a process / self-work?
+   Result: a suggested plan of work. Example: "I've got half an hour every morning to strengthen my feminine."
+5. **Daily tick-off** — open it on the phone each morning, do the process, tap it as completed, get on with the day.
+6. **Milestones** — "well done" at 7 days, 2 weeks, 30 days, 2 months, 3 months, and so on.
+7. **Check-ins** — at milestones: time for something else? Time for a review?
+8. **Practitioner sessions** — Level 1 and Level 2 students can reach out to a practitioner and book a paid one-on-one session for guidance.
+
+## Open questions
+
+- Where the list of Inna's processes comes from, and who decides which process suits which issue (Inna's own mapping vs. AI working from course material).
+- How the dashboard knows what a student has bought (link to Go High Level or separate).
+- Whether the dashboard links back to the replays in the members area for each process.
+- What "private" has to mean in practice, given intake covers trauma and health and is processed by AI.
+- How health issues are handled (wording, disclaimers, when to point to a practitioner or professional).
+- What practitioners see and do in their own dashboard; how they are listed, booked and paid.
+- "App on their phone": installable web app vs. app-store app.
+- What the first version includes and what waits.
+- Free with the course, or a paid add-on?
+
+## Decisions
+
+_None yet._
