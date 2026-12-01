@@ -31,7 +31,23 @@ A growth dashboard for students, built in code as its own website (probably on a
 7. **Check-ins** — at milestones: time for something else? Time for a review?
 8. **Practitioner sessions** — Level 1 and Level 2 students can reach out to a practitioner and book a paid one-on-one session for guidance.
 
+## Feel
+
+- Website and phone app mirror each other: same content, same progress.
+- Very visual, very interactive, asks questions, encouraging, guiding.
+- The student always has a clear path for doing the work.
+
+## Audio library (added in round 2)
+
+- The app holds the latest, best audio version of every process.
+- Unlocked by level: Level 1 students get Level 1 audios; Level 2 students get Level 1 and Level 2; and so on.
+- To be guided by Inna through a process, the student opens the app and presses play. It plays directly in the app.
+- **Automatic completion:** if they press play in the app and the audio reaches the end, that process is marked as done for the day automatically. No manual tick needed.
+
 ## Open questions
+
+- Who picks the "best version" of each process audio, and where those recordings live today.
+- Auto-complete details: does skipping ahead count; what about doing a process without the audio (manual tick still available?).
 
 - Where the list of Inna's processes comes from, and who decides which process suits which issue (Inna's own mapping vs. AI working from course material).
 - How the dashboard knows what a student has bought (link to Go High Level or separate).
