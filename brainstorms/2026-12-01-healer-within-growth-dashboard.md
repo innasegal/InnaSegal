@@ -79,4 +79,8 @@ Questions the research raised:
 
 ## Decisions
 
-_None yet._
+- 2026-12-01: Inna wants to use AI in the dashboard.
+- 2026-12-01: The AI only ever makes a suggestion. Students should know themselves which process they want; the suggestion is for when they are not sure.
+- 2026-12-01: No health claims will be made. The dashboard encourages people to do the work they want to do.
+- 2026-12-01: There will be a body of data and information supplied to help the AI choose which process to suggest.
+- 2026-12-01: Notion is the home for these notes from now on (page "Awaken the Healer Within — Growth Dashboard", with sub-pages "Question tracker" and "Research findings"). The files in this folder are a snapshot as of this date.
